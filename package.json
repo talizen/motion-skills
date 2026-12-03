@@ -1,0 +1,13 @@
+{
+  "name": "talizen-motion-skills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-engines.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
